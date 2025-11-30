@@ -5,3 +5,5 @@ agno
 google-generativeai
 duckduckgo-search
 python-multipart
+google-genai
+
