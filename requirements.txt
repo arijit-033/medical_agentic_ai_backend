@@ -2,8 +2,8 @@ fastapi
 uvicorn
 pillow
 agno
-google-generativeai
 duckduckgo-search
 python-multipart
 google-genai
+
 
